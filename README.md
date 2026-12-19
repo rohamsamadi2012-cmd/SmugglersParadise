@@ -4,6 +4,8 @@
 
 Smuggler's Paradise is a .NET MAUI game about trust, set in a lawless port. It is a themed adaptation of *The Evolution of Trust* by Nicky Case (ncase.me/trust), which builds on Robert Axelrod's *The Evolution of Cooperation*. The game is made for learning. You play short deals, watch how other crews act, and learn why trust grows or breaks.
 
+DISCLAIMER: The UI design is AI-assisted, but the game's backend and logic is designed and implemented by humans.
+
 ---
 
 ## How the game works
